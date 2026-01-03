@@ -1,0 +1,5 @@
+{
+  "name": "MathVortex AI 2026",
+  "description": "An advanced mathematical problem solver leveraging Gemini 3 Pro for step-by-step calculus, algebra, and word problem solutions with LaTeX rendering.",
+  "requestFramePermissions": []
+}
